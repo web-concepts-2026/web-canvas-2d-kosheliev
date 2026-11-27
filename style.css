@@ -1,0 +1,63 @@
+.main{
+    display: flex;
+    flex-direction: column;
+}
+
+body{
+    margin: 0;
+    display: flex;
+    background: #1a1a1a;
+}
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    background: #2d2d2d;
+}
+.sidebar button{
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    border: 2px solid #555;
+    background: #3a3a3a;
+    border-radius: 20px;
+}
+
+.sidebar button.active {
+    background: #29914a;
+    color: #fff;
+}
+
+.toolbar{
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    align-items: center;
+}
+
+canvas{
+    border: 2px solid #444;
+    background: #fff;
+    cursor: crosshair;
+}
+
+#draw-btn{
+    border-color: #fff;
+    color: #fff;
+}
+
+#erase-btn{
+    border-color: #fff;
+    color:#fff;
+}
+
+#undo-btn{
+    border-color: #0c00f3;
+    color:#fff;
+}
+
+#clean-btn{
+    border-color: #d94444;
+    color:#fff;
+}

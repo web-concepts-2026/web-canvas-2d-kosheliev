@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canvas Drawing Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="sidebar">
+        <button id = "draw-btn">D</button>
+        <button id = "erase-btn">E</button>
+        <button id = "undo-btn">↺</button>
+        <button id = "clean-btn">C</button>
+        <button id = "stamp-btn">○</button>
+      </div>
+      <div class="main">
+        <div class = toolbar>
+      <input type="range" id="brush-size" min="1" max="100" value="5">
+      <input type="color" id="color-pick" value="#000000">
+        </div>
+      <canvas id="canvas"></canvas>
+      <script src="script.js"></script>
+        </div>
+</body>
+</html>
